@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>💡 Muhammad Raheel’s JS Learning Simulator</title>
+ <link rel="stylesheet" href="jslogic.css">
+</head>
+<body>
+  <header>
+    <div class="title">
+      <div class="logo" aria-hidden="true">
+        <svg width="40" height="40" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <rect rx="6" ry="6" width="48" height="48" fill="#F7DF1E"/>
+          <path d="M14 35v-6h4v6h4v-6h2v6c0 3-2 5-6 5s-6-2-6-5zM28 34c0 2 1 3 3 3 2 0 3-1 3-3v-8h-2v8c0 1 0 2-1 2-1 0-1-1-1-2v-8h-2v8z" fill="#000"/>
+        </svg>
+      </div>
+      <div>
+        <h1>💡 Muhammad Raheel’s JavaScript Learning Simulator</h1>
+        <div class="meta">200 compact JS examples — click any button to see output</div>
+      </div>
+    </div>
+
+    <div class="controls">
+      <input id="search" type="search" placeholder="Search example..." oninput="filterButtons()" />
+      <button onclick="resetAll()" title="Reset 'a' and clear logs">Reset All</button>
+      <button onclick="clearLog()">🧹 Clear Logs</button>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="left">
+      <div class="section-title">Examples (click to run)</div>
+      <div id="buttons" class="buttons" aria-live="polite"></div>
+      <div style="margin-top:12px; color:#a7f7c2; font-size:12px">Tip: Use the search box to quickly find examples (e.g., "array", "promise", "loop").</div>
+    </section>
+
+    <aside class="right">
+      <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:8px;">
+        <div class="meta">Console Log</div>
+        <div class="meta">Current a = <span id="aValue">10</span></div>
+      </div>
+      <div id="log" class="log" role="log" aria-live="polite"></div>
+      <footer>Created for learning — extend any example with your own code!</footer>
+    </aside>
+  </main>
+
+<script src="logic.js"></script>
+</body>
+</html>
